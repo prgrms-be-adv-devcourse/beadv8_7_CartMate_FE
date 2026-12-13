@@ -8878,10 +8878,17 @@
             "type": "string",
             "maxLength": 300,
             "minLength": 0
+          },
+          "idempotencyKey": {
+            "type": "string",
+            "maxLength": 64,
+            "minLength": 0,
+            "pattern": "[A-Za-z0-9_-]*"
           }
         },
         "required": [
-          "amount"
+          "amount",
+          "idempotencyKey"
         ]
       },
       "PaymentResponse": {

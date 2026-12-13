@@ -13,4 +13,10 @@ export interface PaymentRefundRequest {
      * @maxLength 300
      */
   memo?: string;
+  /**
+     * @minLength 0
+     * @maxLength 64
+     * @pattern [A-Za-z0-9_-]*
+     */
+  idempotencyKey: string;
 }
